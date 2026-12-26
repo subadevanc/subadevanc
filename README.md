@@ -95,8 +95,11 @@ Also: OWASP ZAP · Nmap · sqlmap · OWASP Web & API Top 10 · CVSS · AWS IAM /
 ## 📊 GitHub
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=subadevanc&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;theme=tokyonight" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subadevanc&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight" height="165" alt="top languages" />
+
+<a href="https://github.com/subadevanc"><img src="https://img.shields.io/github/followers/subadevanc?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=36BCF7" alt="Followers" /></a>
+<a href="https://github.com/subadevanc/mcpprobe"><img src="https://img.shields.io/github/stars/subadevanc/mcpprobe?style=for-the-badge&amp;logo=github&amp;label=MCPProbe%20stars&amp;color=36BCF7" alt="MCPProbe stars" /></a>
+<img src="https://img.shields.io/badge/Focus-Web%20%26%20API%20%7C%20MCP%20Security-36BCF7?style=for-the-badge" alt="Focus" />
+
 </div>
 
 ## 💼 Experience

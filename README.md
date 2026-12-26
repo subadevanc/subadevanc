@@ -92,16 +92,6 @@ Co-founder of **[Flaggers United](https://flaggersunited.vercel.app)** — ranke
 
 Also: OWASP ZAP · Nmap · sqlmap · OWASP Web & API Top 10 · CVSS · AWS IAM / VPC / Security Hub
 
-## 📊 GitHub
-
-<div align="center">
-
-<a href="https://github.com/subadevanc"><img src="https://img.shields.io/github/followers/subadevanc?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=36BCF7" alt="Followers" /></a>
-<a href="https://github.com/subadevanc/mcpprobe"><img src="https://img.shields.io/github/stars/subadevanc/mcpprobe?style=for-the-badge&amp;logo=github&amp;label=MCPProbe%20stars&amp;color=36BCF7" alt="MCPProbe stars" /></a>
-<img src="https://img.shields.io/badge/Focus-Web%20%26%20API%20%7C%20MCP%20Security-36BCF7?style=for-the-badge" alt="Focus" />
-
-</div>
-
 ## 💼 Experience
 
 **DevSecOps Intern — TechForce Services** (Jun–Jul 2025) — security lead on migrating the open-source Kimai app to a containerised AWS/GCP deployment: designed least-privilege IAM roles, hardened the network (private subnets, bastion-only key-based SSH, tight inbound rules, encrypted RDS), and verified exposure before deploy with Nmap and AWS Security Hub.

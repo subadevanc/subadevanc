@@ -28,7 +28,7 @@ I find and responsibly disclose real vulnerabilities in web and API targets, and
 
 Co-founder of **[Flaggers United](https://flaggersunited.vercel.app)** — ranked **#24 in India on CTFtime (2026)**.
 
-**21 wins and finals:** 7 firsts · 12 podiums · 2 grand finals.
+**20+ wins and finals:** 7 firsts · 12 podiums · 2 grand finals.
 
 <details>
 <summary><b>Full competition record</b></summary>

@@ -28,7 +28,7 @@ I find and responsibly disclose real vulnerabilities in web and API targets, and
 
 Co-founder of **[Flaggers United](https://flaggersunited.vercel.app)** — ranked **#24 in India on CTFtime (2026)**.
 
-**21 top-three finishes:** 7 firsts · 12 podiums · 2 grand finals.
+**21 wins and finals:** 7 firsts · 12 podiums · 2 grand finals.
 
 <details>
 <summary><b>Full competition record</b></summary>
@@ -68,6 +68,8 @@ Co-founder of **[Flaggers United](https://flaggersunited.vercel.app)** — ranke
 |---|---|---|
 | Finalist — SYF Infosec University Hackathon 2026 | Synchrony | Grand Finale, 3 Jan 2027 |
 | Top 15 — Kaalchakra 2026 CTF Finals | National Forensic Sciences University, Goa | Apr 2026 |
+
+**Also:** Semifinalist — Hackathon X, Bangalore · hosted by NCRC · Nov 2025
 
 </details>
 
